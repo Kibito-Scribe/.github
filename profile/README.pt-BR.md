@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" width="140" alt="Logo do Kibito Scribe"/>
+<img src="../assets/kibito-icon.png" width="140" alt="Logo do Kibito Scribe"/>
 
 # Kibito Scribe
 
